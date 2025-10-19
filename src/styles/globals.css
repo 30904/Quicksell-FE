@@ -1,0 +1,23 @@
+:root{
+  --bg:#ffffff;--text:#0f172a;--muted:#6b7280;--line:#e5e7eb;--brand:#16a34a;--chip:#eaf7ee;
+}
+*{box-sizing:border-box}
+html,body,#root{height:100%}
+body{margin:0;font-family:Inter,system-ui,Segoe UI,Arial,sans-serif;color:var(--text);background:var(--bg)}
+.page{display:flex;flex-direction:column;height:100vh}
+.centered{display:grid;place-items:center;height:60vh}
+.loader{display:flex;gap:.5rem;align-items:center;color:var(--muted)}
+.spinner{width:16px;height:16px;border:2px solid var(--line);border-top-color:var(--brand);border-radius:50%;display:inline-block;animation:spin 1s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.logoTitle{display:flex;gap:10px;align-items:center}
+.titleRow{display:inline-flex;gap:8px;align-items:center;margin-left:24px}
+.title{font-weight:600}
+.countBadge{background:var(--chip);color:var(--brand);border-radius:12px;padding:2px 8px;font-size:12px;margin-left:6px}
+.actions{display:flex;gap:12px;align-items:center}
+.search input{height:36px;border:1px solid var(--line);border-radius:8px;padding:0 12px 0 36px;width:300px;background:#fff url('/src/assets/icons/test_Search-3.svg') no-repeat 10px center;margin-left:24px}
+.filters{position:relative}
+.filtersBtn{height:36px;border:1px solid var(--line);border-radius:8px;background:#fff;padding:0 12px;display:inline-flex;gap:8px;align-items:center}
+.btnIcon{width:18px;height:18px}
+.dropdown{position:absolute;top:42px;right:0;background:#fff;border:1px solid var(--line);border-radius:8px;box-shadow:0 6px 18px rgba(0,0,0,.08);display:flex;flex-direction:column;min-width:160px;z-index:20}
+.dropdownItem{padding:8px 12px;background:#fff;border:0;text-align:left}
+.dropdownItem:hover{background:#f7f7f7}
